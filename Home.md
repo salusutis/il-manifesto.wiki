@@ -1,1 +1,3 @@
 Welcome to the il-manifesto wiki!
+
+Questa è la "Hallo page" della nostra iniziativa ...
